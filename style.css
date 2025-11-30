@@ -1,0 +1,233 @@
+:root {
+    --primaria: #f2c811;
+    --secundaria: #1e1e1e;
+    --texto: #333;
+    --fundo: #ffffff;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", sans-serif;
+    background-color: var(--fundo);
+    color: var(--texto);
+    line-height: 1.6;
+}
+
+header {
+    background-color: var(--secundaria);
+    color: white;
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--primaria);
+}
+
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                url('htpps://cdn.pixabay.com/photo/2016/10/10/14/58/chart-1727483_1280.jpg')
+                no-repeat center center/cover;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 2.5em;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 1.2em;
+    margin-bottom: 25px;
+}
+
+.btn {
+    background-color: var(--primaria);
+    color: black;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover{
+    background-color: #e6b800;
+}
+
+section {
+    padding: 50px 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+h2 {
+    color: var(--secundaria);
+    margin-bottom: 15px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+ul li::before {
+    content: "✅ ";
+}
+
+form {
+    background: linear-gradient(145deg, #ffffff, #f9f9f9);
+    padding: 50px 40px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    transition: 0.3s ease;
+}
+
+form:hover {
+    box-shadow: 0 12px 40px rgba(0,0,0,0.15);
+}
+
+.form-header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.form-header h3 {
+    color:var(--secundaria);
+    margin-bottom: 5px;
+    font-size: 1.6em;
+}
+
+.form-header p {
+    font-size: 0.95em;
+    color: #555;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: var(--secundaria);
+}
+
+.input-icon {
+    position: relative;
+}
+
+.input-icon span {
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 1.2em;
+    color: #aaa;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px 15px 12px 40px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-size: 1em;
+    background-color: #fff;
+    transition: all 0.3s ease;
+}
+
+input:focus, textarea:focus {
+    border-color: var(--primaria);
+    box-shadow: 0 0 8px rgba(242, 200, 17, 0.4);
+    outline: none;
+    background-color: #fffdee;
+}
+
+textarea {
+    resize: vertical;
+}
+
+.btn-form {
+    display: block;
+    width: 100%;
+    background: linear-gradient(135deg, #f2c811, #e6b800);
+    color: #000;
+    border: none;
+    border-radius: 10px;
+    padding: 14px;
+    font-size: 1.1em;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+.btn-form:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.2);
+    background: linear-gradient(135deg, #ffe44d, #f2c811);
+}
+
+#msg {
+    margin-top: 15px;
+    font-weight: 600;
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+    form {
+        padding: 30px 20px;
+    }
+
+    input, textarea {
+        font-size: 0.95em;
+    }
+}
+
+footer {
+    background-color: var(--secundaria);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+@media (max-width: 768px) {
+    .hero h1 { font-size: 2em; }
+    .hero p { font-size: 1em; }
+    nav { flex-direction: column; }
+}
+
+.icon {
+    width: 18px;
+    height: 18px;
+    vertical-align: middle;
+    margin-right: 6px;
+    filter: brightness(1.2);
+    transition: transform 0.3s ease;
+}
+
+nav a:hover .icon {
+    transform: scale(1.2);
+}
